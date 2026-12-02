@@ -8,7 +8,7 @@ build/
 /CTestTestfile.cmake
 /Testing/
 /Makefile
-
+MyPlacement/.gitignore
 # 编译和链接产物
 *.o
 *.obj
